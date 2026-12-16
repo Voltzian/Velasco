@@ -1,0 +1,60 @@
+ul li a {
+    color: orange;
+}
+
+/* ALL ELEMENT SELECTOR */
+/* RESET FOR DIFFERENT BROWSER */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ALL ELEMENT SELECTOR */
+
+body{
+ background-color: rgb(107, 57, 57);
+}
+
+ul{
+    list-style-type: none;
+}
+
+/* CLASS SELECTOR */
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 10px 30px;
+    background-color: rgb(102, 83, 55);
+}
+
+.sec{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+}
+
+.text{
+    color: orange;
+    background-color: rgb(150, 127, 87);
+    padding: 2px 4px ;
+    border-radius: 5px;
+
+}
+
+.text:hover{
+    color: rgb(102, 83, 55);
+}
+
+#face{
+    border-radius: 10px;
+}
+
+footer{
+    background-color: rgb(102, 83, 55);
+    color: orange;
+    text-align: center;
+}
